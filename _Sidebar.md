@@ -26,7 +26,7 @@ Array, Set, Map Containers
 
 UObject Replication
 
-Replicated Script values
+Lua Script Value Replication
 
 Lua RPCs
 
