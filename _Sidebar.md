@@ -26,7 +26,7 @@ Primitives
 
 UObject / Actor types
 
-Struct Types
+[[Struct Types]]
 
 Enum Types
 
