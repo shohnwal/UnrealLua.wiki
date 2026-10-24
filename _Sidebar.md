@@ -26,11 +26,11 @@ Type checking
 
 Primitives 
 
-UObject / Actor types
-
 [[Struct Types]]
 
 Enum Types
+
+UObject / Actor types
 
 [[Array, Set, Map Containers]]
 
