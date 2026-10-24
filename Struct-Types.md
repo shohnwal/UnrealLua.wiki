@@ -1,5 +1,7 @@
 UnrealLua supports creating and using Unreal Structs, such as FHitResult or FVector.
 
+### Simple Instantiation
+
 To instantiate a native (C++) struct with default property values, simply call the datatype name
 ```Lua
 local hit = FHitResult()
@@ -15,6 +17,26 @@ local myStructAsset = import "/Game/FirstPerson/Structs/BPTestStruct.BPTestStruc
 -- create an instance of the imported type
 local myStructInstance = myStructAsset()
 ```
+
+### Reading and Writing Fields
+
+You can access any fields of structs by using the corresponding property names
+```Lua
+local vec = FVector()
+vec.X = 3.14
+vec.Y = 1
+vec.Z = vec.X + vec.Z
+```
+
+Field access can also be chained
+
+```Lua
+local hit = FHitResult()
+-- Location is a FVector
+hit.Location.X = 100
+```
+
+### Instantiation with values
 
 To pass in values during construction, pass in the values in order of the properties.
 Any non-assigned values will receive default values
