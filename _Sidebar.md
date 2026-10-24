@@ -14,7 +14,7 @@
 
 [[Attaching Lua Scripts to UObjects]]
 
-[[Modding Lua Scripts]]
+[[Script Loading Customization]]
 
 [[Lua Value Changed Events]]
 
@@ -30,7 +30,7 @@ Primitives
 
 [[Enum Types]]
 
-UObject / Actor types
+[[UObject and Actor types]]
 
 [[Array, Set, Map Containers]]
 
