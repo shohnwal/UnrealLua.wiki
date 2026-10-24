@@ -8,9 +8,11 @@
 
 [[Lua State Lifetime]]
 
+[[Plugin Structure]]
+
 ### UObject Lua Scripting
 
-[[Default Lua Scripts]]
+[[Attaching Lua Scripts to UObjects]]
 
 [[Modding Lua Scripts]]
 
@@ -18,7 +20,7 @@
 
 [[Timers and Delays]]
 
-### Handling Datatypes
+### Handling Datatypes in Lua
 
 Type checking
 
