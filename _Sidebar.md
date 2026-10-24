@@ -20,6 +20,8 @@
 
 ### Handling Datatypes
 
+Type checking
+
 Primitives 
 
 UObject / Actor types
