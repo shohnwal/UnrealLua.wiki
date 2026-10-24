@@ -1,4 +1,4 @@
-UnrealLua supports creating and using Unreal Structs, such as FHitResult or FVector.
+UnrealLua supports creating and using Unreal Structs, such as FHitResult or FVector. Any C++ struct type marked with the usual Unreal Engine USTRUCT() macro is usable and any Blueprint-based struct type can be used as well.
 
 ### Simple Instantiation
 
@@ -9,7 +9,7 @@ local vec = FVector()
 ```
 UnrealLua automatically registers all native struct types and makes them available by using their name with a 'F'-prefix.
 
-To avoid memory bloat, UnrealLua does NOT automatically register Blueprint assets. To instantiate a Blueprint Struct, you have to import it first by using the 'import' keyword and the path to the struct asset
+To avoid memory bloat, UnrealLua does NOT automatically register Blueprint struct assets. To instantiate a Blueprint struct, you have to import it first by using the 'import' keyword and the path to the struct asset
 ```Lua
 -- 'myStructAsset' contains a struct type definition for the imported type
 local myStructAsset = import "/Game/FirstPerson/Structs/BPTestStruct.BPTestStruct"
@@ -62,7 +62,7 @@ local vec = FVector({X = 1, Z = 3, Y = 2})
 local hit = FHitResult({Distance = 5.0, Location = vec})
 ```
 
-If a struct property, in this case 'Location' (a FVector property), you may omit the data type and UnrealLua will figure out the type for you. This allows you to initialize (nested) structs without having to type the datatype name.
+If a to-be-initialized property is a struct property, you may omit the data type and UnrealLua will figure out the table-struct type conversion for you. This allows you to initialize (nested) structs without having to type the datatype name for the nested types.
 ```Lua
 -- 'Location' is a struct property with 'FVector' type, a table is sufficient enough to initialize it
 local hit = FHitResult({Location = {X = 1, Z = 3, Y = 2}, Distance = 5.0})
