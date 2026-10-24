@@ -32,7 +32,7 @@ UObject / Actor types
 
 Enum Types
 
-Array, Set, Map Containers
+[[Array, Set, Map Containers]]
 
 ### Replication and RPCs
 
