@@ -8,17 +8,25 @@
 
 [[Lua State Lifetime]]
 
-### Lua Scripting
+### UObject Lua Scripting
 
-[[Lua Script Loading]]
+[[Default Lua Scripts]]
 
 [[Modding Lua Scripts]]
 
-UObjects
+[[Lua Value Changed Events]]
 
-Structs
+[[Timers and Delays]]
 
-Enums
+### Handling Datatypes
+
+Primitives 
+
+UObject / Actor types
+
+Struct Types
+
+Enum Types
 
 Array, Set, Map Containers
 
@@ -32,13 +40,15 @@ Lua RPCs
 
 ### Blueprint Support
 
-Lua Value Blueprint Nodes
+Blueprint Lua Value access
 
-Lua Table Blueprint Nodes
+Blueprint Lua Table
 
-Lua Function Blueprint Nodes
+Blueprint Lua Function
 
-Lua Coroutine Blueprint Nodes
+Blueprint Lua Coroutine
+
+Blueprint Lua RPCs
 
 ### Unreal Compiler
 ***
