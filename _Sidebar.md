@@ -28,7 +28,7 @@ Primitives
 
 [[Struct Types]]
 
-Enum Types
+[[Enum Types]]
 
 UObject / Actor types
 
