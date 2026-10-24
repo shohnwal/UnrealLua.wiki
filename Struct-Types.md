@@ -60,10 +60,18 @@ local vec = FVector({X = 1, Z = 3, Y = 2})
 -- only assigns custom vaues to 'Distance' and 'Location' properties
 -- all other properties will contain default values
 local hit = FHitResult({Distance = 5.0, Location = vec})
+
+-- you can also mix ordered- and named property initialization
+-- initialize first property ('X') with value 5, 'Z' will be initialized with 3, rest gets default values
+local vec2 = FVector({5, Z = 3})
 ```
 
 If a to-be-initialized property is a struct property, you may omit the data type and UnrealLua will figure out the table-struct type conversion for you. This allows you to initialize (nested) structs without having to type the datatype name for the nested types.
 ```Lua
 -- 'Location' is a struct property with 'FVector' type, a table is sufficient enough to initialize it
-local hit = FHitResult({Location = {X = 1, Z = 3, Y = 2}, Distance = 5.0})
+-- order-based initialization via integer keys
+local hit = FHitResult({Location = { 1, 2, 3 }, Distance = 5.0})
+
+-- named initialization
+local hit2 = FHitResult({Location = {X = 1, Z = 3, Y = 2}, Distance = 5.0})
 ```
