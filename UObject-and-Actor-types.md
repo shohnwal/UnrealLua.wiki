@@ -26,6 +26,7 @@ local obj = NewObject(BPClass, nil, nil, "MySpecialEffect")
 ### Spawning Actors
 
 Spawning new Actors is done by accessing the World object inside the Lua state.
+
 The argument types are:
 - Actor type 
 - Init table for default property values
@@ -34,13 +35,26 @@ The argument types are:
 - Instigator (optional)
 - ESpawnActorCollisionHandlingMethod (optional)
 
-### Property Access
-
-### Calling UFunctions
-
 ```Lua
 -- spawn a new character, with a custom DisplayName property value, and a spawn location
 local newchar = World:SpawnActor(ACharacter, { DisplayName = "MyActor" }, FTransform({Translation = FVector{X = 100, Y = 100, Z = -500}}))
 ``` 
 
-@TODO : Creating widgets
+Spawning Blueprint class actors requires the same importing as with UObjects:
+```Lua
+local BPActorClass = import "/Game/FirstPerson/Blueprints/BPCharacter.BPCharacter_C"
+-- spawn a new Blueprint actor at the default transform
+local newchar = World:SpawnActor(BPActorClass, nil, FTransform())
+``` 
+
+### Property Access
+
+@TODO
+
+### Calling UFunctions
+
+@TODO
+
+### Creating Widgets
+
+@TODO
