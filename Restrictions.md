@@ -6,11 +6,12 @@ Do not worry, for almost any user doing Lua scripting these restrictions have no
 
 UnrealLua keeps the global table clean by creating an internal hidden table containing definitions for all usable Unreal Engine types and custom keywords. The __index metamethod of the global table's metatable accesses this hidden table
 ```Lua
--- The FHitResult struct type is not actually in the global table, but in a hidden table, accessed via _G's __index metamethod
+-- The FHitResult struct type is not actually in the global table
+-- but in a hidden table, accessed via _G's __index metamethod
 local hit = FHitResult()
--- Same with UClass accessors, like UActorComponent, they are not in the global table but the hidden internal table
+-- Same with UClass accessors, like UActorComponent, they are not in 
+-- the global table but the hidden internal table
 local cmp = NewObject(UActorComponent)
--- same goes for UEnums or special keywords like 'import' or 'utype' (see the corresponding wiki pages for details)
 ```
 If you modify _G's metatable, Lua scripts will no longer be able to find the Unreal Engine type definitions.
 
