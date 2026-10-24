@@ -1,0 +1,47 @@
+UnrealLua supports creating and using Unreal Structs, such as FHitResult or FVector.
+
+To instantiate a native (C++) struct with default property values, simply call the datatype name
+```Lua
+local hit = FHitResult()
+local vec = FVector()
+```
+UnrealLua automatically registers all native struct types and makes them available by using their name with a 'F'-prefix.
+
+To avoid memory bloat, UnrealLua does NOT automatically register Blueprint assets. To instantiate a Blueprint Struct, you have to import it first by using the 'import' keyword and the path to the struct asset
+```Lua
+-- 'myStructAsset' contains a struct type definition for the imported type
+local myStructAsset = import "/Game/FirstPerson/Structs/BPTestStruct.BPTestStruct"
+
+-- create an instance of the imported type
+local myStructInstance = myStructAsset()
+```
+
+To pass in values during construction, pass in the values in order of the properties.
+Any non-assigned values will receive default values
+```Lua
+-- creates a FVector with X=1, Y=2, Z=3 and uses it
+-- as an argument for the hitresult
+local vec = FVector(1,2,3)
+-- FhitResult with Faceindex=1, Time = 0, Distance = 1 and Location = vec,
+-- the remaining properties get default-initialized
+local hit = FHitResult(1, 0.0, 1.0, vec)
+
+-- or in one line
+local hit2 = FHitResult(1, 0.0, 1.0, FVector(1,2,3))
+```
+
+Alternatively, you can also use a table for named property initialization.
+Any property not named in the table will be default-initialized
+```Lua
+-- named table can name properties in any order
+local vec = FVector({X = 1, Z = 3, Y = 2})
+-- only assigns custom vaues to 'Distance' and 'Location' properties
+-- all other properties will contain default values
+local hit = FHitResult({Distance = 5.0, Location = vec})
+```
+
+If a struct property, in this case 'Location' (a FVector property), you may omit the data type and UnrealLua will figure out the type for you. This allows you to initialize (nested) structs without having to type the datatype name.
+```Lua
+-- 'Location' is a struct property with 'FVector' type, a table is sufficient enough to initialize it
+local hit = FHitResult({Location = {X = 1, Z = 3, Y = 2}, Distance = 5.0})
+```
