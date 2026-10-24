@@ -18,9 +18,9 @@ local myStructAsset = import "/Game/FirstPerson/Structs/BPTestStruct.BPTestStruc
 local myStructInstance = myStructAsset()
 ```
 
-### Reading and Writing Fields
+### Reading and Writing Properties
 
-You can access any fields of structs by using the corresponding property names
+You can access any properties of structs by using the corresponding property names
 ```Lua
 local vec = FVector()
 vec.X = 3.14
@@ -32,7 +32,7 @@ Field access can also be chained
 
 ```Lua
 local hit = FHitResult()
--- Location is a FVector
+-- 'Location' is a FVector struct property of FHitResult
 hit.Location.X = 100
 ```
 
