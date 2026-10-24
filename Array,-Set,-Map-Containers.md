@@ -7,10 +7,13 @@ To use arrays, call TArray() with the desired datatype
 local arr = TArray(int32)
 -- you can also use the string name of the inner datatype
 local arr2 = TArray('int32')
--- UObject array
+-- Any Blueprint-supported datatype is supported as inner elements
 local objArr = TArray(UObject)
 local charArr = TArray(ACharacter)
 local vecArr = TArray(FVector)
+local nameArr = TArray(FName)
+local strArr = TArray(FString)
+local boolArr = TArray(boolean)
 ```
 
 You may use a table as second argument for initial elements
