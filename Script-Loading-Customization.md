@@ -1,4 +1,4 @@
-In addition of just using default Lua scripts from the /Content/Lua/DefaultScript/ directory (see [[Attaching Lua Scripts to UObjects]]), UnrealLua is capable of loading and applying scripts depending on the used Unreal Engine GameMode class for a level.
+In addition of just using default Lua scripts from the `/Content/Lua/DefaultScript/` directory (see [[Attaching Lua Scripts to UObjects]]), UnrealLua is capable of loading and applying scripts depending on the used Unreal Engine GameMode class for a level.
 
 Do you want want a different Lua script depending on Singleplayer or Multiplayer game modes, perhaps to balance abilities and items?
 
@@ -31,7 +31,7 @@ We want to have the SinglePlayer game mode use the default scripts for both clas
 - For MPBattleRoyale we want a specialized script for AMyCharcter
 - For MPDeathmatch we want a specialized script for the Blueprint MyItem
 
-To achieve this, create a new folder called "GameMode" inside the /Content/Lua directory. This is the main directory containing all game mode-specialized scripts. Add another directory with the game mode name, and then use the same Lua script name conventions as for default scripts:
+To achieve this, create a new folder called `GameMode` inside the `/Content/Lua/` directory. This is the main directory containing all game mode-specialized scripts. Add another directory with the game mode name, and then use the same Lua script name conventions as for default scripts:
 
 ```
 /Content/Lua/DefaultScript/MyCharacter.lua  
