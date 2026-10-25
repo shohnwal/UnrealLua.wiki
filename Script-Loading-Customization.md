@@ -1,8 +1,6 @@
 In addition of just using default Lua scripts from the `/Content/Lua/DefaultScript/` directory (see [[Attaching Lua Scripts to UObjects]]), UnrealLua is capable of loading and applying scripts depending on the used Unreal Engine GameMode class for a level.
 
-Do you want want a different Lua script depending on Singleplayer or Multiplayer game modes, perhaps to balance abilities and items?
-Or perhaps have only a single game mode for which you want to apply a different script, but otherwise use the default script?
-Or do you want a different script for every single different game mode? Or perhaps you want full control to assign individual scripts for any spawned UObject/AActor instance?
+Do you want want a different Lua script depending on Singleplayer or Multiplayer game modes, perhaps to balance abilities and items? Or do you want a different script for a UObject class for every single different game mode? Or perhaps you want full control to assign individual scripts for any spawned UObject/AActor instance?
 
 UnrealLua can do all of that.
 
