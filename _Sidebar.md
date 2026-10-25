@@ -22,9 +22,11 @@
 
 ### Handling Datatypes in Lua
 
-Type checking
+[[Accessing Unreal Properties]]
 
-Primitives 
+[[Type checking]]
+
+[[Primitive types]]
 
 [[Struct Types]]
 
@@ -36,36 +38,36 @@ Primitives
 
 ### Replication and RPCs
 
-UObject Replication
+[[UObject Replication]]
 
-Lua Script Value Replication
+[[Lua Value Replication]]
 
-Lua RPCs
+[[Lua RPCs]]
 
 ### Blueprint Support
 
-Blueprint Lua Value access
+[[Blueprint Lua Value access]]
 
-Blueprint Lua Table
+[[Blueprint Lua Tables]]
 
-Blueprint Lua Function
+[[Blueprint Lua Functions]]
 
-Blueprint Lua Coroutine
+[[Blueprint Lua Coroutines]]
 
-Blueprint Lua RPCs
+[[Blueprint Lua RPCs]]
 
 ### Unreal Compiler
 ***
-Compiler Overview
+[[Compiler Overview]]
 
-Creating UClass
+[[Creating UEnum]]
 
-Creating UScriptStruct
+[[Creating UScriptStruct]]
 
-Creating UEnum
+[[Creating UClass]]
 
-Property Annotation
+[[Property Annotation]]
 
-UFunction Annotation 
+[[UFunction Annotation]]
 
-Static Class Data
+[[Static (Shared) Class Data]]
