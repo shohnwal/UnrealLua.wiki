@@ -1,12 +1,8 @@
 In addition of just using default Lua scripts from the `/Content/Lua/DefaultScript/` directory (see [[Attaching Lua Scripts to UObjects]]), UnrealLua is capable of loading and applying scripts depending on the used Unreal Engine GameMode class for a level.
 
 Do you want want a different Lua script depending on Singleplayer or Multiplayer game modes, perhaps to balance abilities and items?
-
 Or perhaps have only a single game mode for which you want to apply a different script, but otherwise use the default script?
-
 Or do you want a different script for every single different game mode?
-
-UnrealLua can also give you complete control over assigning Lua scripts only to single Objects, regardless of their class. want every spawned Soldier character use the default script, but for some Soldier instances you want a completely unique script with a a fully customizable path?
 
 UnrealLua can do all of that.
 
@@ -48,5 +44,9 @@ Now, UnrealLua will use the default script for MyCharacter, unless we play MPBat
 The same goes for MyItem and MPDeathMatch.
 
 ### Loading Unique scripts on a per-instance basis:
+
+UnrealLua can also give you complete control over assigning Lua scripts only to single Objects, regardless of their class. want every spawned Soldier character use the default script, but for some Soldier instances you want a completely unique script with a a fully customizable path?
+
+No problem!
 
 @TODO: Document
