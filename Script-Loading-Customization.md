@@ -2,7 +2,7 @@ In addition of just using default Lua scripts from the `/Content/Lua/DefaultScri
 
 Do you want want a different Lua script depending on Singleplayer or Multiplayer game modes, perhaps to balance abilities and items?
 Or perhaps have only a single game mode for which you want to apply a different script, but otherwise use the default script?
-Or do you want a different script for every single different game mode?
+Or do you want a different script for every single different game mode? Or perhaps you want full control to assign individual scripts for any spawned UObject/AActor instance?
 
 UnrealLua can do all of that.
 
