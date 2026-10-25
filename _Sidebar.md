@@ -56,8 +56,8 @@
 
 [[Blueprint Lua RPCs]]
 
-### Unreal Compiler
-***
+### Unreal Type Compiler
+
 [[Compiler Overview]]
 
 [[Creating UEnum]]
