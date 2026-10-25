@@ -16,26 +16,26 @@ Example:
 -- A normal script for an Actor
 local Script = {}
 
-function obj:ReceiveBeginPlay()
+function Script:ReceiveBeginPlay()
   --can be initiated from UObject
   --Params : Callback (function name or function), interval, shouldLoop, initialdelay, {additionalArgs}
   --Returns : Timer handle
-  obj.TimerHandle = obj:SetTimer("OnTimer", 4, true, 4, "selfTimer")
+  self.TimerHandle = self:SetTimer("OnTimer", 4, true, 4, "selfTimer")
 
   --Can be set via World
   --Params : UObject, Callback (str or function), interval, shouldLoop, initialdelay, {additionalArgs}
   --Returns : Timer handle
-  obj.TimerHandle = World:SetTimer(obj, "OnTimer", 5, true, 5, "worldTimer")
+  self.TimerHandle = World:SetTimer(self, "OnTimer", 5, true, 5, "worldTimer")
 
   --One-time timers can also be done via Delay
   --Params : UObject, Callback (str or function), interval, {additionalArgs}
   --Returns : Timer handle
-  obj.TimerHandle = obj:Delay("OnDelay", 3, FVector(1,2,3))
+  self.TimerHandle = self:Delay("OnDelay", 3, FVector(1,2,3))
 
-  obj.TimerHandle = World:Delay(obj, "OnDelay", 5, "meow", true)
+  self.TimerHandle = World:Delay(self, "OnDelay", 5, "meow", true)
 end
 
-function obj:OnTimer(arg)
+function Script:OnTimer(arg)
   assert(utype(arg) == "string")
   if arg == "selfTimer" then
     --timer set via self
@@ -44,7 +44,7 @@ function obj:OnTimer(arg)
   end
 end
 
-function obj:OnDelay(arg1, arg2)
+function Script:OnDelay(arg1, arg2)
   if utype(arg1) == "FVector" then
     assert(arg1 == FVector(1,2,3)
     assert(arg2 == nil)
@@ -54,4 +54,14 @@ function obj:OnDelay(arg1, arg2)
   end
 end
 
+```
+
+To clear a timer or delay, call ClearTimer using the handle
+```Lua
+local handle = obj:SetTimer("OnTimer", 4, true, 4, "selfTimer")
+
+obj:ClearTimer(handle)
+
+-- alternatively, call on World
+World:ClearTimer(handle)
 ```
