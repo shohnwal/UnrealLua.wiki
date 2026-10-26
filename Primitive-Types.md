@@ -1,4 +1,6 @@
-UnrealLua supports all basic Lua types. However, when creating a container (Array, Map or Set), see [[Array, Set, Map Containers]] that contains a primitive, you need to specify which primitive you want. The following types are supported:
+UnrealLua supports all basic Lua types (nil, bool, number, string, table, function, coroutine, thread).
+
+However, when creating a container (Array, Map or Set), see [[Array, Set, Map Containers]] that contains a primitive as inner type, you need to specify which Unreal Engine-supported primitive type you want. The following primitive types are supported:
 
 Boolean types
 - boolean
@@ -24,7 +26,11 @@ local map = TMap(FString, float)
 In addition, you may also call the number primitives to clamp values to that type range
 ```Lua
 local largeNumber = 10000000
--- calling uint8() clamps that number in the number range of that type
+-- calling uint8() clamps that number in the number range of that type (0-255)
 local clamped = uint8(largeNumber)
 assert(clamped == 255)
+
+local negativeNumber = -10
+local clamped = uint64(negativeNumber)
+assert(clamped == 0)
 ```
